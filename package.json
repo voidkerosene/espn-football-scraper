@@ -1,0 +1,33 @@
+{
+  "name": "espn-football-scraper",
+  "version": "1.0.0",
+  "description": "ESPN Football Scraper: a Node.js API for football competitions, live matches, scores, fixtures, teams, logos, images, and tables.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/routes.js && node --check src/espnClient.js && node --check src/cache.js && node --check src/normalizers.js"
+  },
+  "keywords": [
+    "espn",
+    "football",
+    "soccer",
+    "scraper",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "compression": "^1.7.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "redis": "^5.12.1"
+  }
+}

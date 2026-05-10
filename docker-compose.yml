@@ -1,0 +1,25 @@
+services:
+  api:
+    build: .
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      PROJECT_NAME: ESPN Football Scraper
+      NODE_ENV: production
+      PORT: 3000
+      HOST: 0.0.0.0
+      CORS_ORIGIN: "*"
+      CACHE_DRIVER: redis
+      REDIS_URL: redis://redis:6379
+      REDIS_KEY_PREFIX: espn-football-scraper
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    command: redis-server --appendonly yes
+    volumes:
+      - redis-data:/data
+
+volumes:
+  redis-data:
