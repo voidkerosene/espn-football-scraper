@@ -142,21 +142,3 @@ X-Cache-Misses
 X-Cache-Sets
 X-Cache-Bypasses
 ```
-
-## GitHub Upload
-
-```bash
-git init
-git add .
-git commit -m "Initial ESPN Football Scraper API"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/espn-football-scraper.git
-git push -u origin main
-```
-
-## Notes
-
-- CORS is enabled for `GET`, `HEAD`, `POST`, `DELETE`, and `OPTIONS`.
-- The old `/api/football/...` routes redirect to the shorter routes.
-- Do not commit `.env`; use `.env.example` for public config defaults.
-- Check ESPN's terms and robots policies before public or commercial usage.
